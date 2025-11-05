@@ -36,10 +36,11 @@ env/
 .DS_Store
 Thumbs.db
 
-# BIOS dumps
+# BIOS dumps and analysis
 *.bin
 *.rom
 *.dump/
+*.report.txt
 
 # Temporary files
 *.tmp
